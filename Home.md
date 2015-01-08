@@ -1,1 +1,1 @@
-Somos estudiantes de la carrera de [ingeniería de software](http://es.wikipedia.org/wiki/Ingenier%C3%ADa_de_software) de la Universidad Autónoma de Yucatán, tenemos como objetivo desarrollar una pequeña tienda de libros para poder aprender  el _framework_ de _Ruby on Rails_.
+Somos estudiantes de la carrera de [ingeniería de software](http://es.wikipedia.org/wiki/Ingenier%C3%ADa_de_software) de la Universidad Autónoma de Yucatán, tenemos como objetivo desarrollar una pequeña tienda de libros para poder aprender el _framework_ de _Ruby on Rails_.
